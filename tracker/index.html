@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-theme="neutral">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elysium Bridge Tracker — $KEEPER</title>
+<meta name="description" content="Paste an Elysium → HyperEVM withdrawal transaction or address to see its status and when it can be claimed. Unofficial, read-only, no wallet connection.">
+<link rel="canonical" href="https://keepercat.xyz/tracker">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keepercat.xyz/tracker">
+<meta property="og:site_name" content="$KEEPER">
+<meta property="og:title" content="Elysium Bridge Tracker — $KEEPER">
+<meta property="og:description" content="Paste an Elysium → HyperEVM withdrawal to see its status and when it can be claimed. Unofficial, read-only, no wallet connection.">
+<meta property="og:image" content="https://keepercat.xyz/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@KeeperOnEly">
+<meta name="twitter:title" content="Elysium Bridge Tracker — $KEEPER">
+<meta name="twitter:description" content="Paste an Elysium → HyperEVM withdrawal to see its status and when it can be claimed. Unofficial, read-only, no wallet connection.">
+<meta name="twitter:image" content="https://keepercat.xyz/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/DMSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js?v=launch1"></script>
+<script>
+  // Apply the theme before first paint: ?theme=neutral|keeper overrides config.defaultTheme.
+  (function () {
+    var t = new URLSearchParams(location.search).get("theme");
+    if (t === "plain") t = "neutral";
+    var ok = { neutral: 1, keeper: 1 };
+    document.documentElement.dataset.theme = ok[t] ? t : ((window.TRACKER_CONFIG || {}).defaultTheme || "keeper");
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#q">Skip to the search box</a>
+<div class="topbar" role="banner">
+  <span class="name">Bridge Tracker</span>
+  <span class="pill">Unofficial</span>
+  <span class="spacer"></span>
+  <a class="hide-sm" id="nav-how" href="#how-h">How timing works</a>
+  <a id="nav-bridge" href="https://elysium.kinetiq.xyz/bridge" target="_blank" rel="noopener">Official bridge<span class="sr-only"> (opens in a new tab)</span></a>
+</div>
+
+<main id="main">
+  <div class="hero">
+    <img id="mascot" src="" alt="" hidden>
+    <h1>Elysium Bridge Tracker</h1>
+    <p id="tagline">Check an Elysium → HyperEVM withdrawal and see exactly where it is and when it can be claimed.</p>
+  </div>
+
+  <section class="card search" aria-labelledby="q-label">
+    <form id="f" novalidate>
+      <label id="q-label" for="q">Withdrawal transaction hash or wallet address</label>
+      <div class="row">
+        <input id="q" name="q" placeholder="0x…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="q-hint">
+        <button class="btn" id="go" type="submit">Check status</button>
+      </div>
+      <p id="q-error" class="field-error" role="alert" hidden></p>
+      <p id="q-hint" class="hint">A transaction hash is 0x + 64 characters; an address (0x + 40) lists its withdrawals. Read-only: this page never asks you to connect a wallet or sign anything.</p>
+    </form>
+  </section>
+
+  <section id="out" aria-live="polite" aria-busy="false" aria-label="Results"></section>
+
+  <section class="card explain" aria-labelledby="how-h">
+    <details id="how">
+      <summary id="how-h">How the claim time is calculated</summary>
+      <ol>
+        <li><b>You start a withdrawal on Elysium.</b> It emits an <code>L2ToL1Tx</code> event with a withdrawal number (its position in the outbox).</li>
+        <li><b>A checkpoint is posted to HyperEVM.</b> Elysium is an Arbitrum Orbit chain. A validator regularly posts an <em>assertion</em> (checkpoint) to the rollup contract on HyperEVM covering recent Elysium blocks (recently about once an hour). Your withdrawal is covered once an assertion includes its block.</li>
+        <li><b>The challenge period runs.</b> Each checkpoint waits a set number of HyperEVM blocks so anyone can dispute it. The current setting is <span class="live" data-live="period">86,400</span> blocks, about <span class="live" data-live="hours">23.6</span> hours at <span class="live" data-live="spb">~1</span> s per block, read live from the rollup contract. Each checkpoint uses the period recorded when its parent checkpoint was posted. The on-chain setting dropped from 483,840 blocks (about 5.5 days) to 86,400 around Nov 11, 2026, so some docs may still say 5.5 days.</li>
+        <li><b>The checkpoint is confirmed, then you claim</b> on HyperEVM through the official bridge. Checkpoints are confirmed in order by Elysium's validator, so a checkpoint can't be confirmed before the ones ahead of it, and the confirmation itself can come later than the earliest possible time.</li>
+      </ol>
+      <p>So the realistic wait is <b>about a day</b>: usually a couple of hours until a checkpoint covers your withdrawal, plus about 23.6 hours of challenge period (roughly 25&ndash;27 hours in total), plus however long the validator takes to confirm. "Ready" and "Claimed" are exact (read from the rollup and outbox). "Waiting" shows the earliest time the checkpoint can be confirmed: <code>checkpoint block + its challenge period</code>, never earlier than the checkpoints ahead of it, converted with the measured HyperEVM block speed. If no checkpoint covers your withdrawal yet, the next one is projected from recent ones (rougher). If that time has already passed, the tracker says it's waiting on Elysium's validator instead of counting down. If live data can't be read, it shows an error rather than a guess.</p>
+      <p class="small" id="live-status">Live network values load after your first lookup.</p>
+      <p class="small">Read more: <a id="doc-elysium" href="#">Elysium bridging docs</a> · <a id="doc-triport" href="#">Triport bridge docs</a> · <a id="doc-arb" href="#">Arbitrum: how withdrawals work</a> · <a id="doc-bold" href="#">Arbitrum BoLD</a></p>
+    </details>
+  </section>
+
+  <section class="card disclaimer" aria-label="Disclaimer">
+    <b>Unofficial tool, estimates only.</b> Not affiliated with Elysium, Kinetiq or Hyperliquid. It reads public chain data directly from your browser (Elysium and HyperEVM RPCs); nothing is sent anywhere else. Times can shift if block speed changes or checkpoints are late. It never asks for a wallet connection, signature, private key or seed phrase. Always claim through the official bridge: <a href="https://elysium.kinetiq.xyz/bridge" rel="noopener" target="_blank">elysium.kinetiq.xyz/bridge<span class="sr-only"> (opens in a new tab)</span></a>.
+  </section>
+
+  <footer>
+    <p><a href="https://keepercat.xyz">Built by the $KEEPER community</a> · MIT licensed<span id="src-link"></span></p>
+    <p><a id="theme-switch" href="?theme=neutral">Switch theme</a></p>
+  </footer>
+</main>
+
+<script src="themes.js?v=fix1"></script>
+<script src="assertion-snapshot.js?v=fix1"></script>
+<script src="tracker-core.js?v=fix1"></script>
+<script src="app.js?v=fix1"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>$KEEPER receipts: every prize, lock and burn, with proof on the Elysium chain</title>
+<meta name="description" content="Every $KEEPER contest prize, the locked liquidity, the locked dev tokens and any burns, each with a link to the Elysium chain.">
+<meta name="theme-color" content="#0b1730">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://keepercat.xyz/receipts/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keepercat.xyz/receipts/">
+<meta property="og:site_name" content="$KEEPER">
+<meta property="og:title" content="$KEEPER receipts">
+<meta property="og:description" content="Every prize paid, every lock, every burn: with a link to the chain for each one.">
+<meta property="og:image" content="https://keepercat.xyz/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@KeeperOnEly">
+<meta name="twitter:image" content="https://keepercat.xyz/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=gtb2a">
+<link rel="stylesheet" href="/assets/live.css?v=prize-rule1">
+<link rel="stylesheet" href="/assets/receipts.css?v=rc2">
+</head>
+<body class="sub">
+<a class="skip" href="#receipts">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/">
+    <img src="/assets/logo-160.webp" width="36" height="36" alt="">
+    <span>$KEEPER</span>
+  </a>
+  <nav aria-label="Primary">
+    <a class="start-link" href="/">Home</a>
+    <a href="/roadmap/">Roadmap</a>
+    <a class="trk-link" href="/games/">Games</a>
+    <a class="trk-link" href="/stats/">Stats</a>
+    <a class="trk-link on" href="/receipts/" aria-current="page">Receipts</a>
+    <a class="play-link" href="/play">Play</a>
+    <a class="play-link play2-link" href="/bridge2/">Bridge 2</a>
+  </nav>
+</header>
+
+<main id="receipts">
+  <section class="stats-hero">
+    <div class="wrap">
+      <h1>Receipts 🧾</h1>
+      <p>Every prize paid, every lock, every burn. Each one links to the Elysium chain so you can check it yourself. Nothing here is a screenshot.</p>
+      <div class="stats-bar"><span id="rcStamp">Reading the Elysium chain…</span><button type="button" id="rcRefresh">Refresh</button></div>
+    </div>
+  </section>
+
+  <section class="stats-section" aria-labelledby="sum-h">
+    <div class="wrap">
+      <h2 id="sum-h">At a glance</h2>
+      <div class="rc-tiles">
+        <div class="rc-tile"><span class="rc-n" id="sumPaid">…</span><span class="rc-l">$KEEPER paid to winners</span><span class="rc-s" id="sumPaidN"></span></div>
+        <div class="rc-tile"><span class="rc-n" id="sumLock">…</span><span class="rc-l">dev $KEEPER locked</span><span class="rc-s" id="sumLockD"></span></div>
+        <div class="rc-tile"><span class="rc-n">🔒</span><span class="rc-l">liquidity locked</span><span class="rc-s">in Ascend, since launch</span></div>
+        <div class="rc-tile"><span class="rc-n" id="sumBurn">…</span><span class="rc-l">$KEEPER burned</span><span class="rc-s" id="sumBurnS"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section" id="prizes" aria-labelledby="prizes-h">
+    <div class="wrap">
+      <h2 id="prizes-h">Contest prizes 🏆</h2>
+      <p class="rc-intro">Prizes are paid from one public prize wallet. This list is every $KEEPER that has ever left it.</p>
+      <p class="rc-note prize-rule">Prizes are for community members and holders. Selling a prize right away forfeits all future winnings.</p>
+      <ol class="rc-list" id="payList"><li class="rc-empty">Loading…</li></ol>
+      <ul class="kv rc-kv">
+        <li><span>Prize wallet funded</span><span id="prizeFunded">…</span></li>
+        <li><span>Paid out so far</span><span id="prizePaidTotal">…</span></li>
+        <li><span>Left for future contests</span><span id="prizeLeft">…</span></li>
+        <li><span>Prize wallet</span><span><a href="https://elysium.kinetiq.xyz/address/0x7d425FCdE123Ad1315c8BbEB4B73F6B155B33395" target="_blank" rel="noopener">0x7d42…3395 ↗</a></span></li>
+      </ul>
+      <p class="rc-note" id="payVerify"></p>
+    </div>
+  </section>
+
+  <section class="stats-section" id="liquidity" aria-labelledby="lp-h">
+    <div class="wrap">
+      <h2 id="lp-h">Liquidity lock 🔒</h2>
+      <article class="stat-card wide">
+        <span class="stat-big" id="lpState">Permanently locked</span>
+        <p class="stat-sub">$KEEPER's trading liquidity (a Uniswap v4 pool) was added by the Ascend launchpad contract in the launch transaction. Ascend's docs describe that liquidity as permanently locked, and the pool has had exactly one liquidity change since launch: the original add.</p>
+        <ul class="kv">
+          <li><span>Launch transaction</span><span><a id="lpLaunchTx" href="#" target="_blank" rel="noopener">…</a></span></li>
+          <li><span>Launched</span><span id="lpLaunchDate">…</span></li>
+          <li><span>Held by</span><span><a href="https://elysium.kinetiq.xyz/address/0xe0dEF4221b9840a610D4e7d55812a79A6431a8eC" target="_blank" rel="noopener">AscendLaunchpadV5 0xe0dE…a8eC ↗</a></span></li>
+          <li><span>Pool ID</span><span class="rc-mono">0x3066…f117f</span></li>
+          <li><span>Liquidity changes since launch</span><span id="lpEvents">…</span></li>
+          <li><span>Position today</span><span id="lpCheck">…</span></li>
+        </ul>
+        <div class="stat-links"><a href="https://ascendlaunch.gitbook.io/docs/launching-on-ascend" target="_blank" rel="noopener">How Ascend locks liquidity ↗</a><a href="https://www.geckoterminal.com/elysium/pools/0x3066089f1087ec7392b1af3f182cc327b4538ed156743843dc4e765c94ff117f" target="_blank" rel="noopener">Pool ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="stats-section" id="devtokens" aria-labelledby="dev-h">
+    <div class="wrap">
+      <h2 id="dev-h">Dev tokens 🔐</h2>
+      <div class="stat-grid">
+        <article class="stat-card">
+          <h3>Locked until May 20, 2027</h3>
+          <span class="stat-big"><span id="lockBal">…</span> <small>$KEEPER</small></span>
+          <p class="stat-sub"><strong id="lockState">…</strong> in an OpenZeppelin VestingWallet. Nothing can be released before the unlock date.</p>
+          <ul class="kv">
+            <li><span>Unlocks</span><span id="lockUnlock">…</span></li>
+            <li><span>Time left</span><span id="lockLeft">…</span></li>
+            <li><span>Released so far</span><span id="lockReleased">…</span></li>
+          </ul>
+          <ul class="rc-tx" id="lockDeposits"></ul>
+          <div class="stat-links"><a href="https://elysium.kinetiq.xyz/address/0x0bE08570AB9b1445a18611aC776106De0A366cC5" target="_blank" rel="noopener">Lock contract ↗</a></div>
+        </article>
+        <article class="stat-card">
+          <h3>The dev wallet</h3>
+          <div class="addr-row"><code>0x89a334890006D39608ecE5458607F06AF1f7c405</code><button type="button" class="copy" id="devCopy">Copy</button></div>
+          <ul class="kv">
+            <li><span>Bought at launch</span><span id="devBought">…</span></li>
+            <li><span>→ prize wallet</span><span id="devToPrize">…</span></li>
+            <li><span>→ dev-token lock</span><span id="devToLock">…</span></li>
+            <li><span>Holds right now</span><span id="devBal">…</span></li>
+            <li><span>Ever sent anywhere else</span><span id="devElse">…</span></li>
+          </ul>
+          <p class="stat-sub muted">The dev wallet is public on purpose: one dev wallet, and everything it bought at launch is accounted for above.</p>
+          <div class="stat-links"><a href="https://elysium.kinetiq.xyz/address/0x89a334890006D39608ecE5458607F06AF1f7c405" target="_blank" rel="noopener">Dev wallet on explorer ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section" id="burns" aria-labelledby="burn-h">
+    <div class="wrap">
+      <h2 id="burn-h">Buybacks &amp; burns 🔥</h2>
+      <article class="stat-card wide">
+        <span class="stat-big" id="burnBig">…</span>
+        <p class="stat-sub" id="burnSub"></p>
+        <ul class="kv">
+          <li><span>Total supply</span><span><span id="supply">…</span> $KEEPER</span></li>
+          <li><span>$KEEPER sent to a burn address</span><span id="burnCount">…</span></li>
+          <li><span>Buybacks run so far</span><span id="buybackRuns">…</span></li>
+        </ul>
+        <ol class="rc-list" id="burnList"></ol>
+        <p class="stat-sub muted">When a burn happens it will be listed here with its transaction.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="stats-section" aria-labelledby="more-h">
+    <div class="wrap">
+      <h2 id="more-h">More</h2>
+      <nav class="quick-links" aria-label="More">
+        <a href="/stats/">📈 Live stats</a>
+        <a href="/#boards">🏆 Live leaderboards</a>
+        <a href="/#hall">🏛️ Hall of Fame</a>
+        <a href="/play">🎮 Guard the Bridge</a>
+        <a href="/bridge2/">🏰 Guard the Bridge 2</a>
+      </nav>
+      <p class="rc-note">Contract: <span class="rc-mono">0xFD986F139F1CAEF1F16Cc8e8dDD898dAcD929a3e</span> on Elysium (chain ID 99901). Times are CST.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>$KEEPER is a meme coin with no intrinsic value or financial return. Not financial advice.</p>
+    <p>© 2026 $KEEPER</p>
+  </div>
+</footer>
+<script src="/config.js?v=week3"></script>
+<script src="/assets/receipts.js?v=rc2"></script>
+</body>
+</html>

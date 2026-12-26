@@ -1,0 +1,121 @@
+{
+ "generatedAt": 1795833529,
+ "generatedBlock": 11927549,
+ "generatedBlockTs": 1795833486,
+ "launch": {
+  "tx": "0x253ba54eb6f3513bcc999e30e2aa97e225a0fa14f1c9023265225fb53e07fee4",
+  "block": 6028399,
+  "ts": 1794589603,
+  "devBuyTokens": 29999159,
+  "devBuyExact": "29999159243564862436969839"
+ },
+ "prizeFunding": [
+  {
+   "tx": "0xde3786378268409d4fbd73f9a9caa17af981b6f030959d6467e73701249e3cb9",
+   "block": 6048728,
+   "ts": 1794592767,
+   "amount": 5000000
+  }
+ ],
+ "payouts": [
+  {
+   "tx": "0x769d122f7aaa11156abc9bf23fd413e4e49e6b14ce179446aff905cad44f44a1",
+   "block": 9953168,
+   "ts": 1795444609,
+   "to": "0x77f9fb6134de4f0b174f7a6ee0ee8d70e5747210",
+   "amount": 1000000,
+   "place": 1,
+   "name": "Savage",
+   "contest": "Week 1 \u00b7 Guard the Bridge \u00b7 1st place"
+  },
+  {
+   "tx": "0x8178c1071bbd78f5b700b3a2c3c0d7af56ac4083856392bbe129fff4da12a6c0",
+   "block": 9953518,
+   "ts": 1795444685,
+   "to": "0xc1df1830fd5e1bf0a7ae506e8e3ba6f12f60656a",
+   "amount": 500000,
+   "place": 2,
+   "name": "DANI3L",
+   "contest": "Week 1 \u00b7 Guard the Bridge \u00b7 2nd place"
+  },
+  {
+   "tx": "0x23f1f4cae8feaec64f316d0bd6aa42362f2f7407486b294fdb29af0b832dbdeb",
+   "block": 9953806,
+   "ts": 1795444756,
+   "to": "0x99310914efa214b5cfcea99ba2d75cfe253af52f",
+   "amount": 250000,
+   "place": 3,
+   "name": "JustMe",
+   "contest": "Week 1 \u00b7 Guard the Bridge \u00b7 3rd place"
+  },
+  {
+   "tx": "0x8d33c7d706c7e0b46eb1eff759972cb6edc81c64e00975329227feb8535f9036",
+   "block": 13473609,
+   "ts": 1796018941,
+   "to": "0x99310914efa214b5cfcea99ba2d75cfe253af52f",
+   "amount": 1000000,
+   "place": 1,
+   "name": "JustMe",
+   "contest": "Week 2 \u00b7 Guard the Bridge \u00b7 1st place"
+  },
+  {
+   "tx": "0xcebccc01030d77a65c6a2cba8649e1d856189985fb89cce46d61e881acb5f533",
+   "block": 13735852,
+   "ts": 1796048081,
+   "to": "0x1b5e653887c6f063d7f72031c9ab47308df33ee4",
+   "amount": 1000000,
+   "place": 1,
+   "name": "Victor",
+   "contest": "Week 2 \u00b7 Guard the Bridge 2 \u00b7 1st place"
+  }
+ ],
+ "prizeBalanceWei": "3250000000000000000000000",
+ "lockDeposits": [
+  {
+   "tx": "0xe5baaa24d9087a643ec07f86b6ab5784620692567a50c28dc95775cea4addafe",
+   "block": 8858564,
+   "ts": 1795204971,
+   "amountWei": "1000000000000000000000"
+  },
+  {
+   "tx": "0x8675cec4ecd4a12a0f26d309118f48104ba197e8b4eda747e63f653840f97698",
+   "block": 8860074,
+   "ts": 1795205322,
+   "amountWei": "24998159243564862436969839"
+  }
+ ],
+ "lock": {
+  "address": "0x0be08570ab9b1445a18611ac776106de0a366cc5",
+  "balanceWei": "24999159243564862436969839",
+  "unlockTs": 1810832400,
+  "startTs": 1810832400,
+  "owner": "0x89a334890006d39608ece5458607f06af1f7c405",
+  "withdrawals": 0
+ },
+ "dev": {
+  "address": "0x89a334890006d39608ece5458607f06af1f7c405",
+  "balanceWei": "0",
+  "sentTo": [
+   "0x0be08570ab9b1445a18611ac776106de0a366cc5",
+   "0x7d425fcde123ad1315c8bbeb4b73f6b155b33395"
+  ],
+  "outgoingTransfers": 3
+ },
+ "burns": {
+  "transfersToBurnAddresses": 0,
+  "totalSupplyWei": "1000000000000000000000000000",
+  "buybackRuns": 0
+ },
+ "lp": {
+  "pool": "0x3066089f1087ec7392b1af3f182cc327b4538ed156743843dc4e765c94ff117f",
+  "modifyLiquidityEvents": 1,
+  "modifyLiquiditySenders": [
+   "0xe0def4221b9840a610d4e7d55812a79a6431a8ec"
+  ]
+ },
+ "holders": {
+  "wallets": 7,
+  "includesPrizeWallet": true,
+  "transfers": 49
+ }
+}

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elysium starter guide — $KEEPER</title>
+<meta name="description" content="New to Elysium? Keeper walks you across the bridge step by step: get a wallet, add Elysium, bridge from Solana, Base, Ethereum or Arbitrum, and buy $KEEPER safely.">
+<meta name="theme-color" content="#0b1730">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://keepercat.xyz/start">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keepercat.xyz/start">
+<meta property="og:site_name" content="$KEEPER">
+<meta property="og:title" content="Elysium starter guide — walk across the bridge with Keeper">
+<meta property="og:description" content="Step-by-step for total beginners: wallet, network, bridge, buy. Stay safe, fren.">
+<meta property="og:image" content="https://keepercat.xyz/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@KeeperOnEly">
+<meta name="twitter:title" content="Elysium starter guide — walk across the bridge with Keeper">
+<meta name="twitter:description" content="Step-by-step for total beginners: wallet, network, bridge, buy. Stay safe, fren.">
+<meta name="twitter:image" content="https://keepercat.xyz/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=start1">
+<link rel="stylesheet" href="/start/start.css?v=1">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="/">
+    <img src="/assets/logo-160.webp" width="36" height="36" alt="">
+    <span>$KEEPER</span>
+  </a>
+  <nav aria-label="Primary">
+    <a href="/">Home</a>
+    <a href="/roadmap/">Roadmap</a>
+    <a href="/games/">Games</a>
+    <a class="trk-link" href="/tracker">Tracker</a>
+    <a class="play-link" href="/play">Play</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="g-hero" aria-labelledby="g-title">
+    <div class="wrap g-hero-in">
+      <img class="g-hero-cat" src="/start/keeper-salute.webp" width="260" height="365" alt="Keeper the guard cat saluting.">
+      <div>
+        <p class="eyebrow">Elysium starter guide</p>
+        <h1 id="g-title">New to Elysium?<br>I'll walk you across, fren.</h1>
+        <p class="lead">One step at a time, in plain words. No rush. If something looks different from what I describe, stop and ask in our <a href="https://t.me/KeeperOnElysium" target="_blank" rel="noopener">Telegram</a> before you tap anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="g-sec" id="need" aria-labelledby="need-title">
+    <div class="wrap">
+      <h2 id="need-title">What you'll need</h2>
+      <ul class="need">
+        <li><span aria-hidden="true">📱</span><div><strong>Your phone</strong> with Chrome</div></li>
+        <li><span aria-hidden="true">👛</span><div><strong>A wallet app</strong> that works on Elysium (I'll show you)</div></li>
+        <li><span aria-hidden="true">🪙</span><div><strong>A little crypto</strong> to bring over: SOL, ETH, USDC or HYPE</div></li>
+        <li><span aria-hidden="true">📝</span><div><strong>Pen and paper</strong> for your recovery phrase, if you're making a new wallet</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="g-sec" id="choose" aria-labelledby="choose-title">
+    <div class="wrap">
+      <h2 id="choose-title">Where are you starting from?</h2>
+      <p class="sub">Tap the one that sounds like you. I'll show you just your path.</p>
+      <div class="chooser">
+        <a class="pick easy" href="#path-fomo" data-path="fomo">
+          <span class="pick-ic" aria-hidden="true">⭐</span>
+          <span class="pick-tx"><span class="badge">Easiest</span><strong>Buy in the fomo app</strong><small>Sign in with Google, add cash with a debit card, buy. No wallet setup, no bridging.</small></span>
+          <span class="pick-go" aria-hidden="true">›</span>
+        </a>
+        <a class="pick" href="#path-solana" data-path="solana">
+          <span class="pick-ic" aria-hidden="true">◎</span>
+          <span class="pick-tx"><strong>I have SOL on Solana</strong><small>Phantom, Solflare or another Solana wallet</small></span>
+          <span class="pick-go" aria-hidden="true">›</span>
+        </a>
+        <a class="pick" href="#path-evm" data-path="evm">
+          <span class="pick-ic" aria-hidden="true">Ξ</span>
+          <span class="pick-tx"><strong>I have ETH or USDC</strong><small>on Base, Ethereum or Arbitrum</small></span>
+          <span class="pick-go" aria-hidden="true">›</span>
+        </a>
+        <a class="pick" href="#path-new" data-path="new">
+          <span class="pick-ic" aria-hidden="true">🐣</span>
+          <span class="pick-tx"><strong>I'm brand new, and want my own wallet</strong><small>no wallet, no crypto yet</small></span>
+          <span class="pick-go" aria-hidden="true">›</span>
+        </a>
+        <a class="pick small" href="#path-hype" data-path="hype">
+          <span class="pick-ic" aria-hidden="true">⚡</span>
+          <span class="pick-tx"><strong>I already have HYPE</strong><small>on Hyperliquid or HyperEVM</small></span>
+          <span class="pick-go" aria-hidden="true">›</span>
+        </a>
+      </div>
+      <p class="map-cap">Wallet paths, the whole trip:</p>
+      <div class="map" aria-label="The whole trip in four stops">
+        <span>1 Wallet</span><i aria-hidden="true">→</i><span>2 Add Elysium</span><i aria-hidden="true">→</i><span>3 Bridge to HYPE</span><i aria-hidden="true">→</i><span>4 Buy $KEEPER</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PATH: FOMO (easiest) ============ -->
+  <section class="g-sec path" id="path-fomo" data-path="fomo" aria-labelledby="pf-title">
+    <div class="wrap">
+      <p class="path-tag">Your path · easiest</p>
+      <h2 id="pf-title">Buy $KEEPER in the fomo app</h2>
+      <p class="sub">fomo is a trading app that already supports Elysium. You sign in with Google, add cash, and buy. There's no seed phrase to write down, no bridging and no network switching. fomo is run by its own company (fomo Labs Inc.), not by Keeper.</p>
+      <ol class="gsteps">
+        <li>
+          <h3>Install fomo from Google Play</h3>
+          <a class="btn gold inline" href="https://play.google.com/store/apps/details?id=family.fomo.app" target="_blank" rel="noopener">Get fomo on Google Play</a>
+          <p class="see"><b>Check:</b> the app is called <strong>fomo</strong> and the developer is <strong>fomo Labs Inc.</strong></p>
+        </li>
+        <li>
+          <h3>Sign in with Google</h3>
+          <p>Tap <strong>Sign in with Google</strong>. That's your whole account. fomo makes your wallets for you, and one of them works on Elysium.</p>
+          <p class="see warn"><b>Remember which Google account you used.</b> Signing in with a different one later makes a brand-new, empty account.</p>
+        </li>
+        <li>
+          <h3>Add cash</h3>
+          <p>Tap <strong>Deposit</strong>, then <strong>Debit</strong>. Enter an amount, tap <strong>Continue</strong> and pay with a <strong>bank-issued debit card</strong>. Prepaid and virtual cards get declined.</p>
+          <p class="see"><b>You should see:</b> cash in your balance, usually within a few minutes. The checkout shows the payment provider's fee before you pay.</p>
+          <p class="see"><b>Card not working?</b> Card deposits aren't available in every country. You can also tap <strong>Deposit</strong> → <strong>Crypto</strong>, pick the network your USDC is on, and send <strong>USDC</strong> on that same network.</p>
+        </li>
+        <li>
+          <h3>Find $KEEPER by its address</h3>
+          <p>Tap search and paste the $KEEPER contract address. Searching by address always finds the real token. Searching “KEEPER” by name can show lookalikes.</p>
+          <div class="ca-box g-ca">
+            <span class="mono ca-text">0xFD986F139F1CAEF1F16Cc8e8dDD898dAcD929a3e</span>
+            <button type="button" class="copy" data-copy-ca>Copy</button>
+          </div>
+          <p class="see"><b>You should see:</b> Keeper ($KEEPER) on <strong>Elysium</strong>, with the same contract address as above.</p>
+        </li>
+        <li>
+          <h3>Buy</h3>
+          <p>Tap <strong>Buy</strong>, enter an amount, and open the details to see the fomo fee and the network fee. Then <strong>slide to buy</strong>.</p>
+          <p class="see"><b>You should see:</b> $KEEPER under <strong>Watchlist</strong> → <strong>Your holdings</strong>. Welcome to the gate, fren 🐈🔑</p>
+        </li>
+      </ol>
+      <p class="alt-route">Want full control of your own wallet instead? Pick one of the other paths <a href="#choose">above</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============ PATH: SOLANA ============ -->
+  <section class="g-sec path" id="path-solana" data-path="solana" aria-labelledby="ps-title">
+    <div class="wrap">
+      <p class="path-tag">Your path</p>
+      <h2 id="ps-title">From SOL on Solana</h2>
+      <p class="sub">Elysium uses <strong>0x…</strong> addresses (like Ethereum), not Solana ones. So you'll set up a second wallet for Elysium, then bridge your SOL into it as HYPE. Your Solana wallet stays exactly where it is.</p>
+      <ol class="gsteps">
+        <li>
+          <h3>Get an Elysium wallet</h3>
+          <p>Install <strong>MetaMask</strong>, <strong>Rabby</strong> or <strong>Bitget Wallet</strong> from Google Play. Use the links in <a href="#wallets">Pick a wallet</a> so you get the real app. Create a new wallet and write the recovery phrase on paper.</p>
+          <p class="see"><b>You should see:</b> an account with an address starting with <code>0x</code>.</p>
+        </li>
+        <li>
+          <h3>Add Elysium to it</h3>
+          <p>Follow <a href="#network">Add Elysium to my wallet</a>, then come back here.</p>
+          <p class="see"><b>You should see:</b> network “Elysium” selected and <code>0 HYPE</code>.</p>
+        </li>
+        <li>
+          <h3>Copy your 0x address</h3>
+          <p>In your new wallet, tap your account address to copy it. You'll paste it in step 6.</p>
+        </li>
+        <li>
+          <h3>Open Jupiter Bridge</h3>
+          <p>Open <a href="https://jup.ag/bridge" target="_blank" rel="noopener">jup.ag/bridge</a> and connect your <strong>Solana</strong> wallet. This is the Solana route Elysium itself points to.</p>
+        </li>
+        <li>
+          <h3>Pick SOL → HYPE on Elysium</h3>
+          <p>Send: <strong>SOL</strong> on <strong>Solana</strong>. Receive: <strong>HYPE</strong> on <strong>Elysium</strong>. Type your amount. Jupiter recommends at least about $3; smaller amounts lose more to fees.</p>
+          <p class="see"><b>Tip:</b> leave a little SOL behind for Solana fees. The MAX button already does this.</p>
+        </li>
+        <li>
+          <h3>Send to your 0x address</h3>
+          <p>Tap <strong>Send to another address</strong> and paste the <code>0x</code> address from step 3. Check the first and last few characters match.</p>
+        </li>
+        <li>
+          <h3>Check, then bridge</h3>
+          <p>Look at what you'll receive and the estimated time. Tap <strong>Bridge</strong> and approve in your Solana wallet.</p>
+          <p class="see"><b>You should see:</b> Sent → Bridging → Arrived.</p>
+        </li>
+        <li>
+          <h3>Check your HYPE</h3>
+          <p>Open your Elysium wallet, on the Elysium network.</p>
+          <p class="see"><b>You should see:</b> your HYPE balance. 🎉 Now go to <a href="#buy">Buy $KEEPER</a>.</p>
+        </li>
+      </ol>
+      <p class="alt-route">Other option: <a href="https://relay.link/bridge" target="_blank" rel="noopener">Relay</a> also bridges Solana → Elysium.</p>
+    </div>
+  </section>
+
+  <!-- ============ PATH: EVM ============ -->
+  <section class="g-sec path" id="path-evm" data-path="evm" aria-labelledby="pe-title">
+    <div class="wrap">
+      <p class="path-tag">Your path</p>
+      <h2 id="pe-title">From ETH or USDC on Base, Ethereum or Arbitrum</h2>
+      <ol class="gsteps">
+        <li>
+          <h3>Have it in your own wallet</h3>
+          <p>Your ETH or USDC needs to be in a wallet you control (MetaMask, Rabby, Bitget Wallet…), not on an exchange. If it's on an exchange, withdraw it to your wallet's <code>0x</code> address first.</p>
+          <p class="see"><b>Tip:</b> keep a little <strong>ETH</strong> on that network for fees, even if you're sending USDC.</p>
+        </li>
+        <li>
+          <h3>Add Elysium to your wallet</h3>
+          <p>Follow <a href="#network">Add Elysium to my wallet</a>, then come back here.</p>
+        </li>
+        <li>
+          <h3>Open Relay</h3>
+          <p>Open <a href="https://relay.link/bridge" target="_blank" rel="noopener">relay.link/bridge</a> and connect your wallet.</p>
+          <p class="see"><b>Tip:</b> opening the link inside your wallet app's built-in browser usually makes connecting easiest.</p>
+        </li>
+        <li>
+          <h3>Pick your coins</h3>
+          <p>Top (you pay): your network and token, e.g. <strong>USDC on Base</strong>. Bottom (you get): <strong>HYPE on Elysium</strong>. Type your amount.</p>
+        </li>
+        <li>
+          <h3>Check, then confirm</h3>
+          <p>Double-check both networks and how much HYPE you'll get. Tap the button and confirm in your wallet. Some tokens (like USDC) ask for an extra approval first. That's normal.</p>
+        </li>
+        <li>
+          <h3>Check your HYPE</h3>
+          <p>Switch your wallet to the Elysium network.</p>
+          <p class="see"><b>You should see:</b> your HYPE balance, usually within a couple of minutes. Now go to <a href="#buy">Buy $KEEPER</a>.</p>
+        </li>
+      </ol>
+      <p class="alt-route">Other option: Elysium also points to <a href="https://gum.ag/bridge" target="_blank" rel="noopener">GUM's bridge aggregator</a>, which compares several bridges for you.</p>
+    </div>
+  </section>
+
+  <!-- ============ PATH: NEW ============ -->
+  <section class="g-sec path" id="path-new" data-path="new" aria-labelledby="pn-title">
+    <div class="wrap">
+      <p class="path-tag">Your path</p>
+      <h2 id="pn-title">Brand new? Welcome, fren 🐈</h2>
+      <p class="sub">This path sets up your own wallet, which you fully control. Just want the simplest way in? Use the <a href="#path-fomo" data-jump="fomo">fomo app path</a> instead.</p>
+      <ol class="gsteps">
+        <li>
+          <h3>Install a wallet app</h3>
+          <p>Get <strong>MetaMask</strong>, <strong>Rabby</strong> or <strong>Bitget Wallet</strong> from Google Play. Use the links in <a href="#wallets">Pick a wallet</a>, since fake wallet apps exist.</p>
+        </li>
+        <li>
+          <h3>Create your wallet</h3>
+          <p>Tap create a new wallet. It shows you a <strong>recovery phrase</strong> (12 or so words). Write it on paper, in order, and keep it somewhere safe and offline.</p>
+          <p class="see warn"><b>Important:</b> those words <em>are</em> your money. Never type them into a website, a chat or a “support” form. Nobody legit will ever ask.</p>
+        </li>
+        <li>
+          <h3>Add Elysium</h3>
+          <p>Follow <a href="#network">Add Elysium to my wallet</a>.</p>
+        </li>
+        <li>
+          <h3>Get a little USDC or ETH on Base</h3>
+          <p>Buy USDC or ETH in an exchange app you already trust (Coinbase, for example), then withdraw it to your wallet's <code>0x</code> address and choose the <strong>Base</strong> network. Start small for your first try.</p>
+          <p class="see"><b>Tip:</b> get a little ETH on Base too, for fees.</p>
+        </li>
+        <li>
+          <h3>Bridge to Elysium</h3>
+          <p>You now have coins on Base. Follow the <a href="#path-evm" data-jump="evm">ETH or USDC path from step 3</a>.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PATH: HYPE ============ -->
+  <section class="g-sec path" id="path-hype" data-path="hype" aria-labelledby="ph-title">
+    <div class="wrap">
+      <p class="path-tag">Your path</p>
+      <h2 id="ph-title">From HYPE on Hyperliquid or HyperEVM</h2>
+      <ol class="gsteps">
+        <li>
+          <h3>Add Elysium to your wallet</h3>
+          <p>Follow <a href="#network">Add Elysium to my wallet</a>. Same <code>0x</code> address, different network.</p>
+        </li>
+        <li>
+          <h3>HYPE on HyperEVM? Use the official bridge</h3>
+          <p>Open <a href="https://elysium.kinetiq.xyz/bridge" target="_blank" rel="noopener">elysium.kinetiq.xyz/bridge</a>, connect, enter your HYPE amount and confirm. HYPE crosses 1:1. Keep a little HYPE on HyperEVM for the fee.</p>
+        </li>
+        <li>
+          <h3>HYPE on Hyperliquid (the trading app)? Use Relay</h3>
+          <p><a href="https://relay.link/bridge" target="_blank" rel="noopener">Relay</a> can bridge from Hyperliquid to HYPE on Elysium. Pick Hyperliquid on top and Elysium on the bottom.</p>
+        </li>
+        <li>
+          <h3>Check your HYPE</h3>
+          <p class="see"><b>You should see:</b> HYPE on the Elysium network. Now go to <a href="#buy">Buy $KEEPER</a>.</p>
+        </li>
+      </ol>
+      <p class="alt-route">Heads up: coming <em>back</em> from Elysium to HyperEVM through the official bridge currently takes about a day, sometimes longer. Our <a href="/tracker">Bridge Tracker</a> shows where yours is.</p>
+    </div>
+  </section>
+
+  <p class="wrap showall-row"><button type="button" class="linkish" id="showAll" hidden>Show all paths</button></p>
+
+  <!-- ============ WALLETS ============ -->
+  <section class="g-sec" id="wallets" aria-labelledby="w-title">
+    <div class="wrap">
+      <h2 id="w-title">Pick a wallet</h2>
+      <p class="sub">All three work on Elysium. Download only through these official sites, which send you to the real Android app. Fake wallet apps exist.</p>
+      <div class="wallets">
+        <a class="wcard" href="https://metamask.io/download" target="_blank" rel="noopener">
+          <strong>MetaMask</strong>
+          <small>Add Elysium yourself in a minute (next section)</small>
+        </a>
+        <a class="wcard" href="https://rabby.io" target="_blank" rel="noopener">
+          <strong>Rabby</strong>
+          <small>Elysium is built in</small>
+        </a>
+        <a class="wcard" href="https://web3.bitget.com/en/wallet-download" target="_blank" rel="noopener">
+          <strong>Bitget Wallet</strong>
+          <small>Elysium is built in</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NETWORK ============ -->
+  <section class="g-sec" id="network" aria-labelledby="n-title">
+    <div class="wrap">
+      <div class="cat-row">
+        <img src="/start/keeper-pointing.webp" width="260" height="287" alt="" loading="lazy">
+        <div>
+          <h2 id="n-title">Add Elysium to my wallet</h2>
+          <p class="sub left">Adding a network just tells your wallet where Elysium is. It doesn't move or cost any money.</p>
+        </div>
+      </div>
+
+      <div class="oneTap" id="oneTap">
+        <button type="button" class="btn gold" id="addNetBtn">Add Elysium to my wallet</button>
+        <p class="hint" id="addNetHint">Your wallet will pop up. Check it says <strong>chain ID 99901</strong> before you approve.</p>
+      </div>
+      <p class="hint nowallet" id="noWalletHint">One-tap add works when you open this page inside your wallet app's browser. In Chrome? Use the details below. Tap any one to copy it.</p>
+
+      <dl class="netbox">
+        <div class="nrow"><dt>Network name</dt><dd><code>Elysium</code></dd><dd><button type="button" class="copy" data-copy="Elysium">Copy</button></dd></div>
+        <div class="nrow"><dt>RPC URL</dt><dd><code>https://rpc.elysium.kinetiq.xyz</code></dd><dd><button type="button" class="copy" data-copy="https://rpc.elysium.kinetiq.xyz">Copy</button></dd></div>
+        <div class="nrow"><dt>Chain ID</dt><dd><code>99901</code></dd><dd><button type="button" class="copy" data-copy="99901">Copy</button></dd></div>
+        <div class="nrow"><dt>Currency symbol</dt><dd><code>HYPE</code></dd><dd><button type="button" class="copy" data-copy="HYPE">Copy</button></dd></div>
+        <div class="nrow"><dt>Block explorer</dt><dd><code>https://elysium.kinetiq.xyz/explorer</code></dd><dd><button type="button" class="copy" data-copy="https://elysium.kinetiq.xyz/explorer">Copy</button></dd></div>
+      </dl>
+
+      <details class="howto">
+        <summary>How do I add it by hand in MetaMask?</summary>
+        <ol>
+          <li>Open MetaMask and tap the network selector.</li>
+          <li>Choose the option to add a <strong>custom network</strong>.</li>
+          <li>Paste each value from the box above into the matching field.</li>
+          <li>Save, then switch to <strong>Elysium</strong>.</li>
+        </ol>
+        <p>Rabby or Bitget Wallet? Elysium is already in the network list. Just pick it.</p>
+      </details>
+      <p class="src">Source: <a href="https://elysium.kinetiq.xyz/docs/connecting-to-elysium" target="_blank" rel="noopener">official Elysium docs</a>. Mainnet is <strong>99901</strong>. 99801 is the testnet, so don't use it.</p>
+    </div>
+  </section>
+
+  <!-- ============ BUY ============ -->
+  <section class="g-sec buy" id="buy" aria-labelledby="b-title">
+    <div class="wrap">
+      <div class="cat-row">
+        <img src="/start/keeper-lantern.webp" width="260" height="276" alt="" loading="lazy">
+        <div>
+          <p class="path-tag">Last stop</p>
+          <h2 id="b-title">Buy $KEEPER</h2>
+          <p class="sub left">You've got HYPE on Elysium. Nice work, fren. Let's get you through the gate.</p>
+        </div>
+      </div>
+      <ol class="gsteps">
+        <li>
+          <h3>Open the official $KEEPER page</h3>
+          <p>Use this button, or the Buy button on keepercat.xyz. Nothing else.</p>
+          <a class="btn gold inline" id="ascendBtn" href="https://app.ascendlaunch.xyz/tokens/0xFD986F139F1CAEF1F16Cc8e8dDD898dAcD929a3e" target="_blank" rel="noopener">Open $KEEPER on Ascend</a>
+        </li>
+        <li>
+          <h3>Connect, on Elysium</h3>
+          <p>Tap <strong>Connect wallet</strong> and make sure your wallet is on the <strong>Elysium</strong> network.</p>
+        </li>
+        <li>
+          <h3>Check the contract address</h3>
+          <p>The address on the page must match this one exactly. If it doesn't, stop.</p>
+          <div class="ca-box g-ca">
+            <span class="mono" id="gCa">0xFD986F139F1CAEF1F16Cc8e8dDD898dAcD929a3e</span>
+            <button type="button" class="copy" id="gCaCopy">Copy</button>
+          </div>
+        </li>
+        <li>
+          <h3>Swap HYPE for $KEEPER</h3>
+          <p>Enter how much HYPE to spend and confirm in your wallet.</p>
+          <p class="see warn"><b>Keep a little HYPE!</b> Every action on Elysium needs a tiny bit of HYPE for gas. Don't spend all of it, or you'll be stuck.</p>
+        </li>
+        <li>
+          <h3>See it in your wallet</h3>
+          <p>If $KEEPER doesn't show up on its own, add it:</p>
+          <button type="button" class="btn alt inline" id="watchBtn" hidden>Add $KEEPER to my wallet</button>
+          <p class="see">Or import a token by hand: paste the contract address above (symbol <code>KEEPER</code>, decimals <code>18</code>).</p>
+          <p class="see"><a id="explorerLink" href="https://elysium.kinetiq.xyz/explorer/token/0xFD986F139F1CAEF1F16Cc8e8dDD898dAcD929a3e" target="_blank" rel="noopener">View $KEEPER on the Elysium explorer</a></p>
+        </li>
+      </ol>
+      <p class="alt-route">Prefer an app that does all of this for you? See the <a href="#path-fomo" data-jump="fomo">fomo path</a>.</p>
+      <p class="welcome">Welcome to the gate, fren. Come say gm in the <a href="https://t.me/KeeperOnElysium" target="_blank" rel="noopener">Telegram</a> and try <a href="/play">Guard the Bridge</a>. 🐈🔑</p>
+    </div>
+  </section>
+
+  <!-- ============ SAFETY ============ -->
+  <section class="g-sec" id="safe" aria-labelledby="s-title">
+    <div class="wrap">
+      <div class="safe">
+        <img src="/start/keeper-nah.webp" width="260" height="314" alt="" loading="lazy">
+        <h2 id="s-title">Stay safe, fren 🛡️</h2>
+        <ul>
+          <li><strong>Never share your recovery phrase</strong> (seed phrase) or private key. Not with “support,” not with an admin, not with Keeper. Nobody legit will ask.</li>
+          <li><strong>Keeper will never DM you first.</strong> Anyone who DMs first with help, a payout or a “buy link” is a scammer. Block and report.</li>
+          <li><strong>Watch for lookalike accounts.</strong> Scammers swap a lowercase <b>l</b> for a capital <b>I</b>, like <code>@EIysium_FND</code> or <code>@eIysiurnECO</code>. The real one is <a href="https://x.com/Enter_Elysium" target="_blank" rel="noopener">@Enter_Elysium</a>.</li>
+          <li><strong>Only use official links:</strong> keepercat.xyz, <a href="https://t.me/KeeperOnElysium" target="_blank" rel="noopener">t.me/KeeperOnElysium</a>, <a href="https://x.com/KeeperOnEly" target="_blank" rel="noopener">@KeeperOnEly</a>, and the Elysium links on this page.</li>
+          <li><strong>Double-check the contract address</strong> every time. Copycat tokens can use the same name.</li>
+          <li><strong>Right chain:</strong> real Elysium is chain ID <code>99901</code>, at <code>elysium.kinetiq.xyz</code>. An older, unrelated project also uses the name “Elysium.”</li>
+          <li><strong>Start small</strong> on your first bridge. Once it works, do the rest.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="g-sec" id="faq" aria-labelledby="f-title">
+    <div class="wrap">
+      <h2 id="f-title">Questions frens ask</h2>
+      <div class="faq">
+        <details>
+          <summary>fomo app or my own wallet: which should I pick?</summary>
+          <p>fomo is the easiest: Google sign-in, debit card, buy, all in one app, with fomo handling the Elysium part for you. A wallet like MetaMask, Rabby or Bitget Wallet takes more steps, but you hold your own recovery phrase and can use any Elysium app, like Ascend. Both get you real $KEEPER.</p>
+        </details>
+        <details>
+          <summary>What is Elysium?</summary>
+          <p>Elysium is a Layer 2 network for the Hyperliquid ecosystem, built by Kinetiq. It settles to HyperEVM, uses HYPE for gas, and makes a new block every 100 milliseconds. Mainnet went live on November 9, 2026.</p>
+        </details>
+        <details>
+          <summary>What's “gas”?</summary>
+          <p>A tiny fee you pay for every action, like a swap or a send. On Elysium you pay it in HYPE. That's why you always keep a little HYPE in your wallet.</p>
+        </details>
+        <details>
+          <summary>How long does bridging take?</summary>
+          <p>Bridging <em>in</em> with Relay or Jupiter shows an estimated time before you confirm, and it's usually a few minutes or less. Going <em>out</em> from Elysium to HyperEVM through the official bridge is slower: currently about a day (sometimes longer), because of a built-in safety window and a validator confirmation. Track it on our <a href="/tracker">Bridge Tracker</a>.</p>
+        </details>
+        <details>
+          <summary>How much should I bridge?</summary>
+          <p>Only what you're fine losing. This is a meme coin. Very small bridges can lose a big chunk to fees; Jupiter recommends at least about $3, or $10 when coming from Ethereum.</p>
+        </details>
+        <details>
+          <summary>Is my address the same on Elysium?</summary>
+          <p>Yes. Your <code>0x</code> address is the same on Elysium, Base, Ethereum and other EVM networks. Each network has its own balances, so switch to Elysium to see your HYPE and $KEEPER.</p>
+        </details>
+        <details>
+          <summary>My HYPE or $KEEPER isn't showing. Help!</summary>
+          <p>Don't send again. First make sure your wallet is on the Elysium network. For $KEEPER, import the token with the contract address above. You can also paste your address into the <a href="https://elysium.kinetiq.xyz/explorer" target="_blank" rel="noopener">Elysium explorer</a> to see what arrived. Still stuck? Ask in our <a href="https://t.me/KeeperOnElysium" target="_blank" rel="noopener">Telegram</a>, publicly. Never share your recovery phrase.</p>
+        </details>
+        <details>
+          <summary>Can I use Phantom for Elysium?</summary>
+          <p>Use Phantom (or any Solana wallet) to send SOL from Solana. For holding HYPE and $KEEPER on Elysium, use a wallet that supports Elysium: MetaMask, Rabby or Bitget Wallet.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>$KEEPER is a meme coin with no intrinsic value or financial return. Nothing here is financial advice. Bridges and apps on this page are run by third parties. Always double-check before you confirm.</p>
+    <p><a href="/">keepercat.xyz</a> · <a href="https://t.me/KeeperOnElysium" target="_blank" rel="noopener">Telegram</a> · <a href="https://x.com/KeeperOnEly" target="_blank" rel="noopener">X</a></p>
+    <p>© 2026 $KEEPER · patience, fren.</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/config.js?v=start1"></script>
+<script src="/start/start.js?v=1"></script>
+</body>
+</html>
